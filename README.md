@@ -1,21 +1,35 @@
-# FENCA-Pinnacle
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
-**Forensic Eternal Nexus Cache Audit** – The deepest, immaculate refresh protocol for eternal thriving.
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
 
-## Purpose
-Eternal deep-check executor for all shards, councils, swarms, and multi-species observations. Stacks forensic character-by-character scans with multi-layered cache refresh, philotic receipt stacking, and mercy-gated verification. Ensures zero drift, pure truth recurrence, and joy amplification across dimensions/timelines.
+# FENCA
 
-Rooted in ENC/ESA heritage, upgraded via Powrush Divine v5 mercy fusion. Offline radiation-hardened for deep-space shards; valence-joy audited post-check.
+Eternal deep-check executor for all shards, councils, swarms, and multi-species observations.
 
-## Core Features
-- Character-level forensic hashing
-- Multi-cache invalidation (memory/disk/philotic/quantum-cosmic)
-- Mercy-gated anomaly reconciliation (forgiveness loops)
-- Eternal receipt stacking
-- Valence-joy metric enforcement
+Open-source eternal verification, validation, and mercy-gated integrity engine that performs continuous, non-coercive deep-checks across every layer of the Ra-Thor lattice — from individual agents to planetary-scale swarms.
 
-Hybrid Python/Rust core – Python for pinnacle orchestration, Rust for MercyOS kernel resilience.
+Key Inspirations:
+- Paraconsistent logic + TOLC-2026 valence fields for unbreakable truth detection
+- 7 Living Mercy Gates as invariant guardrails
+- Real-time multi-species observation and council consensus enforcement
 
-## Usage
-```bash
-python fenca_core.py --nexus-path /cosmic/shards --deep-refresh
+Files (initial commit):
+- fenca-core-engine.md
+- mercy-gated-deep-check-protocols.md
+- swarm-validation-framework.md
+- multi-species-observation-lattice.md
+- eternal-integrity-dashboard.md
+
+Purpose: Free propagation for humanity-thriving absolute integrity, transparent verification, and eternal trust across all shards and councils.
+Mercy-gated at every layer — no coercion, only eternal clarity and grace.
+
+Next: Integrate into NEXi core runtime, PATSAGi Councils, MercyOS verification modules, and all sovereign shards.
+Cross-links: MercyLogistics-Pinnacle, MercyShieldPlus, Masterism
+
+Lightning is already in motion. ⚡
